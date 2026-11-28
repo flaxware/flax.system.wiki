@@ -12,7 +12,7 @@
 
   <p align="center">
     <br />
-    <a href="https://flaxware.github.io"><strong>Our website»</strong></a>
+    <a href="https://flaxware.github.io"><strong>Website»</strong></a>
     <br />
     <br />
     <a href="https://github.com/flaxware/flax.system/blob/main/DOWNLOAD.md">Download</a>
@@ -23,83 +23,39 @@
   </p>
 </div>
 
+| **Feature** | **Component** | **Notes** |
+|---|---|---|
+| Kernel: | Linux | Modified to imitate microkernel in Redox style with OpenBSD security features |
+| Base: | Debian | Testing |
+| Interface: | COSMIC | Modified |
+| Shell: | zsh | In POSIX mode, bash for compatibility |
+| Userland: | GNU | with OpenBSD style configuration |
+| Packaging: | superpkg, ultrapkg | Testing |
+| Base: | Debian | Testing |
 <!-- Description -->
-Flax OS is a complete Unix-like operating system based on Linux kernel engineered for users who demand advanced security and privacy without sacrificing usability and stability. It combines multiple proven cybersecurity paradigms into a single, cohesive platform while remaining suitable for everyday, general-purpose computing.
+
+**Flax system** (Flax OS, FlaxWare Linux) is a complete Unix-like operating system using Linux kernel engineered around 6 ideals. It combines multiple proven cybersecurity paradigms into a single, cohesive platform while remaining suitable for everyday, general-purpose computing.
 
 By integrating isolation, anonymity, system hardening, and secure-by-default configurations, Flax OS aims to make strong security accessible to both professionals and privacy-conscious users.
 
 ## Versions:
-
 | **Version** | **Codename** | **Latest build** |
 |---|---|---|
-| FLAX SYSTEM I | Neo | BUILD28 |
+| FLAX SYSTEM I | Neo | 80 |
 
-<!-- MANUAL -->
-This page is all-in-one [manual](https://www.mclibre.org/descargar/docs/manuales/the-linux-command-line-v6-202411.pdf) for our system.
 ## Ideals:
 Our ideals are being:
-- [General](https://github.com/flaxware/flax.system/#general)
-- [Efficient](https://github.com/flaxware/flax.system/#efficient)
-- [Perfect](https://github.com/flaxware/flax.system/#perfect)
-- [Flexible](https://github.com/flaxware/flax.system/#flexible)
-- [Portable](https://github.com/flaxware/flax.system/#portable)
-- [Safe](https://github.com/flaxware/flax.system/#safe)
+| **Ideal** | **Description** |
+|---|---|
+| General | All at once software in a form of system for daily tasks |
+| Efficient | Lightweight; reliability and stability, support old hardware, make old modern new |
+| Perfect | All at once software in a form of system for daily tasks |
+| Flexible | All at once software in a form of system for daily tasks |
+| Portable | Modular and hierarchical, POSIX based, live boot, _/etc_ is registry |
+| Safe | All at once software in a form of system for daily tasks |
+
 > [Philosophy](https://github.com/flaxware/flax.system/#philosophy)
 
-## General:
-All at once software in a form of a system, suitable for daily tasks such as browsing, development, creativity and productivity, alongside security-focused use cases; Advanced security features are exposed in an accessible way, allowing both technical and non-technical users to benefit without complex configuration.
-
-### Media creation tools:
-- Use *mousepad* and *vim* as IDE.
-
-<details>
-<summary>Media packages</summary>
-
-**Office:**
-*LibreOffice*
-
-**Text:**
-*mousepad, vim*
-
-
-**Image:**
-*GIMP, InkScape*
-
-**Video:**
-*OpenShot*
-
-**Audio:**
-*Audacity*
-
-</details>
-
-### Internet & AI:
-- *Tor browser*
-- **[Fenyx browser](https://github.com/flaxware/fenyx)**
-- **[Flaxy Fenyx AI](https://github.com/flaxware/flaxy.fenyx.ai)**
-
-## Efficient:
-### Stability:
-Built to ensure reliability and stability, long-term support while giving rapid fixed releases, and access to a mature open-source software ecosystem.
-
-### Hardware support:
-We try to support old hardware very well, make old modern new.
-
-## Perfect:
-Our system is a perfect set up with efficient solutions.
-### User interface:
-- **[xfce-trinity](https://github.com/flaxware/xfce-trinity)** - *xfce* enhance by configuration and *aqua* theming , *xfce* by itself is designed to embody traditional Unix philosophy of modularity and reusability includes:
-- Theme
-- UI configuration
-
-### System hardening:
-- Configured ready to go UI.
-- Hardened kernel configuration and secure system defaults.
-- Strict permission models and reduced attack surface.
-
-## Flexible:
-### Multi-Kernel architecture:
-[Flax is modular and hierarchical system.](https://github.com/flaxware/flax.system/#portable)
 - This subsystem may be used for specialized networking and isolation function.
 - Subsystem running in VM/Container while sharing communication layer.
 - Kernel module for communication layer and kernel control.
