@@ -1,7 +1,5 @@
 ![alt](url)
-> *Turn your computer into a **supercomputer**.*
 
-<!-- PROJECT LOGO -->
 <br />
 <div align="center">
   <a href="https://github.com/flaxware/flax.system">
@@ -23,27 +21,48 @@
   </p>
 </div>
 
+**Flax system** (Flax OS, FlaxWare Linux) is a complete unified Unix-like operating system using Linux kernel engineered around 6 ideals and follows a defense-in-depth security model, layering multiple protections to reduce attack surfaces, it combines multiple proven cybersecurity paradigms into a single, cohesive platform while remaining suitable for everyday general-purpose computing, COSMIC interface gives you productive, modern, unique and beautiful experience while not going to much on your resources. Flax OS is UNIX third temple rebuild from ashes, for example default shell is fully POSIX based, which aligns with ideals, such as being portable. 
+> _Turn your computer into a **supercomputer**._
+
+# Architecture:
 | **Feature** | **Component** | **Notes** |
 |---|---|---|
+| Family: | Unix-like, Linux | We wish to get UNIX certified, _zsh_ configured to be fully POSIX |
 | Kernel: | Linux | Modified to imitate microkernel in Redox style with OpenBSD security features |
 | Base: | Debian | Testing |
 | Interface: | COSMIC | Modified |
-| Shell: | zsh | In POSIX mode, bash for compatibility |
+| Shell: | _zsh_ | In POSIX mode, _bash_ as secondary shell |
 | Userland: | GNU | with OpenBSD style configuration |
-| Packaging: | superpkg, ultrapkg | Testing |
-| Base: | Debian | Testing |
-<!-- Description -->
+| Packaging: | _superpkg_, _ultrapkg_, _flatpak_ | _superpkg_ is front-end for apt with _nix_ style, _ultrapkg_ is inpired BSD ports collections |
+| Keys: | **Super** | On our system **super** key is in place of **win** |
 
-**Flax system** (Flax OS, FlaxWare Linux) is a complete Unix-like operating system using Linux kernel engineered around 6 ideals. It combines multiple proven cybersecurity paradigms into a single, cohesive platform while remaining suitable for everyday, general-purpose computing.
+## Influence:
+### From itself:
+_top_ is used instead of graphical versions or _htop_ because it is faster than and it consumes far less system resources. After all our monitor program shouldn't be the source of shutdown we are trying to find.
+The best way to learn our system is by tweaking and overstanding its security.
+We try to keep Flax system as "Unixy" as possible while allowing it to mutate like BSD is genetically UNIX.
+Shell on Flax keeps only 50 last commands of command-line history, that shows security paranoia level.
 
-By integrating isolation, anonymity, system hardening, and secure-by-default configurations, Flax OS aims to make strong security accessible to both professionals and privacy-conscious users.
-
-## Versions:
-| **Version** | **Codename** | **Latest build** |
+### Inspirations:
+| **Feature** | **Inspired by** | **Implementation** |
 |---|---|---|
-| FLAX SYSTEM I | Neo | 80 |
+| Registry | Windows, GNU Guix System | Plain text is sacred, _/etc_ is a unified single place for system wide configuration, symbolic links exist as _reg_ and _registry_ |
+| Access model | UNIX, and other Unix-like | Least privilege, mandatory access, users own files and directories |
+| FlaxBox | Knox from Samsung, Qubes OS, Whonix | Isolation with password required; containers and virtual machines |
+| FlaxNet | Tails, Whonix, Kodachi | Firewall, Tor, VPN, DNS encryption, MAC address randomization |
+| FlaxDefender | Bitdefender, ESET, and other anti-viruses | Anti-virus, cleaner, and metadata detox |
+| FlaxWin | Windows, Steam OS | Using Wine, Proton and dedicated technologies allows you to run _.exe_ files |
+| Fenyx | Tor browser, Brave, Librewolf | Browser based on Librewolf; with Tor, VPN, Bittorrent and containers |
+| SploitWare | Metasploit, Kali Linux, Kodachi, Parrot OS | Framework for penetration testing, all in 1 software |
+| Live boot | Unix-like: Tails, Kodachi and NomadBSD style | Optional persistent mode can be achived through FlaxBox, fully erases RAM after ejecting USB |
+| Hierarchy | UNIX | File systems and repositories are made in tree-like architecture |
+| Modularity | UNIX, NetBSD | Code is separated into hardware dependent and independent reusable bricks building hierarchy, software repositories separate it's components into multiple packages |
+| System builder | Debian | _live-build_ is a tool used to package system into a single unified ISO file |
+| _superpkg_ | Windows, MacOS / OS X, Debian, GNU Guix System, NixOS | _.xpkg_ files as _.exe_ or _.pkg_, _.dmg_ from MacOS with GNU Guix / Nix style, _.ppkg_ are portable like _.appimage_ |
+| _ultrapkg_ | BSD, Void Linux | BSD ports collections style |
 
-## Ideals:
+
+# Ideals:
 Our ideals are being:
 | **Ideal** | **Description** |
 |---|---|
@@ -52,122 +71,24 @@ Our ideals are being:
 | Perfect | All at once software in a form of system for daily tasks |
 | Flexible | All at once software in a form of system for daily tasks |
 | Portable | Modular and hierarchical, POSIX based, live boot, _/etc_ is registry |
-| Safe | All at once software in a form of system for daily tasks |
-
-> [Philosophy](https://github.com/flaxware/flax.system/#philosophy)
-
-- This subsystem may be used for specialized networking and isolation function.
-- Subsystem running in VM/Container while sharing communication layer.
-- Kernel module for communication layer and kernel control.
-- Multi-kernel can be used as a microkernel.
-- Microkernel can be used for networking stack, which is used as a Whonix-style gateway model.
-
-### Windows compatibility layer:
-Flax OS allows to run windows executables using Wine, Proton and dedicated technologies.
-- *Q4Wine* as GUI for Wine
-
-### Registry:
-Registry directory is */etc*
-Can be edited using Bash scripting language, contains all system settings.
-
-### Packaging:
-- **[superpkg / xpkg](https://github.com/flaxware/superpkg.xpkg)**
-- *apt*
-- *.deb* with *gdebi*
-- *Synaptic*
-- *GNOME software store*
-
-## Portable:
-Flax is a highly modular system with hierarchy, software repositories separate it's components into multiple packages.
-### Modularity:
-We are putting effort into making components reusable on other systems.
-
-### Hierarchy:
-File systems and repositories are made in tree-like architecture.
-
-### Live boot:
-- Live-session workflows similar to Tails.
-- Optional non-persistent modes to avoid long-term data retention, persistent mode can be achived through FlaxBox.
-- Reduced forensic footprint through ephemeral system states, full RAM erasement.
-
-## Safe:
-- [Offense🔴](https://github.com/flaxware/flax.system/#offense)
-- [Defense🔵](https://github.com/flaxware/flax.system/#defense)
-> We offer both, real security comes from understanding both sides.
-*One of the reasons why our logo is purple*
-
-### Offense:
-Offensive security tools inspired by:
-- Kali Linux — Metasploit, NMap, aircrack-ng, WireShark and other tools.
-- Black Arch — dedicated security tools.
-
-### Defense:
-### Security-first design:
-In the Unix security model, a user may own files and directories.
-Designed to minimize data leakage through hardened defaults, secure networking, and strong encryption. Integrates concepts and technologies inspired by:
-- Qubes OS — compartmentalization and workload isolation.
-- Tails — live OS and non-persistent privacy workflows.
-- Whonix — Tor-based network isolation via a dedicated gateway. 
-- Kodachi — curated security and anonymity tools.
-- Parrot OS — Ingognito mode.
-
-## Security architecture:
-Flax OS follows a defense-in-depth security model, layering multiple protections to reduce attack surfaces and limit the impact of potential compromises.
-
-### Security & privacy tooling:
-- **[FlaxDefender](https://github.com/flaxware/flaxdefender)**
-> Centralized security center, through there you can control firewall rules, Tor routing, metadata cleaning, system monitoring, anti-virus and so on.
-- Full-disk encryption and encrypted user data by default.
-- Modern cryptographic standards for storage and communication.
-- Secure credential and key management practices.
----
-- **[FlaxBox](https://github.com/flaxware/flaxbox)**
-> Envisioned for managing encrypted, isolated environments such and user data. A Knox-like technology, allows users to manage security-related components such as containers and virtual machines, can be injected with USB or just kept on a computer, the container is fully encyptable, after you eject a box, the RAM block of box itself gets erased.
-- Application and service isolation inspired by Qubes OS and Knox principles.
-- Use of containers, sandboxes, and Linux namespaces.
-- Least-privilege execution to prevent lateral movement.
-- Pre-installed and curated security tools inspired by Kodachi.
-- Encryption utilities for data at rest and in transit.
----
-- **[FlaxNet](https://github.com/flaxware/flaxnet)**
-> Tor, VPN, Proxy, Torrent and full gateway technology.
-- Optional Whonix gateway architecture to isolate network traffic.
-- Tor-based routing for anonymized connections.
-- Firewall-enforced separation between applications and the network.
-- DNS leak prevention and traffic filtering.
-- Pentesting tools within system by default, not all but basic ones yes, if you want a full bundle write install the following: "sudo superpkg install flax-pentest".
-- Clear security states and configurable privacy modes.
-- Balanced automation to prevent misconfiguration.
-- Security features designed to be understandable and controllable.
-
-## Philosophy:
-Flax system is god's third temple rebuild from ashes (Temple OS reference). Unix philosophy implementation.
-The idea for [ideals](https://github.com/flaxware/flax.system#ideals) comes from C++;
-- The use of plain text for storing data;
-- Hierarchical file system;
-
-### Standard X:
-In ancient Unix the *sticky bit* (octal 1000) now has a holdover in Flax, it was possible (in ancient Unix) to mark executable file "not swapable", kernel ignores the *sticky bit*, but if applied to directory, it prevents flexible users from deleting or renaming files; Using *ps* options without the leading dash invokes the command with "BSD style" behavior. The Linux version of the *ps* program found in several different Unix implementations; *top* is better than the graphical versions or *htop* because it is faster than and it consumes far less system resources. After all our monitor program shouldn't be the source of shutdown we are trying to find, that's why we didn't include *htop* but we still included *xfce4-taskmanager* for Windows familiar users; The way to learn our system is by tweaking and overstanding its security; We try to keep Flax sys "Unixy" while allowing it to mutate; *bash* on Flax keeps only 50 last commands in command-line history;
-
-### Special keys:
-- **Super key** instead of Win key.
-- **Menu key** is language switching key.
-- **Meta key** is name for right Alt; We kept name due to historical reasons.
-- **Uni key** is name for right Ctrl key; Keeps the screen awake until you press it again.
-
+| Safe | Offense and defense, we offer both, real security comes from understanding both sides. |
+> _Minimalism, but with attention to detail..._
 
 ## Project goals:
-- Deliver a secure-by-default hybrid of UNIX and Unix-like standarts.
+- Be fully POSIX compliant.
+- Become UNIX certified.
+- Become mainstream Linux distro.
+- Deliver a secure-by-default system.
 - Make advanced cybersecurity concepts accessible to a wider audience.
 - Provide a reliable platform for secure computing and everyday use.
 
-## Target audience:
-- Privacy-conscious users.
-- Security and Unix developers and researchers.
-- Everyday users.
-- Users seeking a hardened Linux desktop for daily use.
-- Linux and Unix users.
+# Versions:
+| **Version** | **Codename** | **Latest build** |
+|---|---|---|
+| FLAX SYSTEM I | Neo | 80 |
 
-## Contributing:
-Contributions, suggestions, bug and vulnerability feedbacks are welcome.
-Please open issues for bugs, vulnerabilities and submit pull requests to help improve Flax OS.
+## History:
+**Flax** started in December 2021, with desktop users being the target while being security-first, there was a big research done to build a system, many desktop environments were on our eye, the interface before _COSMIC_ was _xfce_ themed and called _nitro-trinity_ then _xfce-trinity_. At first the idea was to use OpenBSD as a base, then Redox, was also in mind. Diamond shaped logo came from **super** key on our system, purple color comes as a metaphor to two pills from Matrix movie being mixed, red is offense, blue is defense. The idea for ideals comes from "The C++ Programming Language" book.
+
+We believe that Linus Torvalds hadn't actually written Linux from scratch, but rather reused source code of MINIX itself to have working code base. As the development progressed, MINIX code was gradually phased out completely. From ancient UNIX the **sticky bit** (octal 1000) now has a holdover in Flax, it was possible (in ancient Unix) to mark executable file "not swapable", kernel ignores the **sticky bit**, but if applied to directory, it prevents flexible users from deleting or renaming files. Taken from BSD, using *ps* options without the leading dash invokes the command with "BSD style" behavior. The Linux version of the *ps* program found in several different UNIX implementations.
+
