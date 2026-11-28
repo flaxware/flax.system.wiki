@@ -2,26 +2,26 @@
 
 <br />
 <div align="center">
-  <a href="https://github.com/flaxware/flax.system">
-    <img src="images/logo.png" alt="Logo" width="150" height="150">
+  <a href="https://github.com/flaxware/flax.system/blob/main/images/logo.png">
+    <img src="https://github.com/flaxware/flax.system/blob/main/images/logo.png" alt="FLAXWARE" width="150" height="150">
   </a>
 
   <h3 align="center">FLAX SYSTEM</h3>
 
   <p align="center">
     <br />
-    <a href="https://flaxware.github.io"><strong>Website»</strong></a>
+    <a href="https://flaxware.github.io"><strong>HOME»</strong></a>
     <br />
     <br />
     <a href="https://github.com/flaxware/flax.system/blob/main/DOWNLOAD.md">Download</a>
     &middot;
     <a href="https://github.com/flaxware/flax.system/blob/main/LICENSE">View license</a>
     &middot;
-    <a href="https://flaxware.github.io/#contact">Contact us</a>
+    <a href="https://flaxware.github.io/flax.system">Website</a>
   </p>
 </div>
 
-**Flax system** (Flax OS, FlaxWare Linux) is a complete unified Unix-like operating system using Linux kernel engineered around 6 ideals and follows a defense-in-depth security model, layering multiple protections to reduce attack surfaces, it combines multiple proven cybersecurity paradigms into a single, cohesive platform while remaining suitable for everyday general-purpose computing, COSMIC interface gives you productive, modern, unique and beautiful experience while not going to much on your resources. Flax OS is UNIX third temple rebuild from ashes, for example default shell is fully POSIX based, which aligns with ideals, such as being portable. 
+**Flax system** (Flax OS, FlaxWare Linux) is a complete unified Unix-like operating system using Linux kernel engineered around 6 ideals and follows a defense-in-depth security model, layering multiple protections to reduce attack surfaces, it combines multiple proven cybersecurity paradigms into a single, cohesive platform while remaining suitable for everyday general-purpose computing, built to trust. COSMIC interface gives you productive, modern, unique and beautiful experience while not going to much on your resources. Flax OS is third temple of UNIX rebuild from ashes, for example, default shell is fully POSIX based, which aligns with ideals such as being portable. This is the sacred return of the universal UNIX idea using its own ideals, security is built in, not optional. Modular components build hierarchy, which is natural for us, this is not a weird aesthetic, this is system hygiene. POSIX, SUS and LSB are "standard X" bible in addition to ideals.
 > _Turn your computer into a **supercomputer**._
 
 # Architecture:
