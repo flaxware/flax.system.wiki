@@ -27,11 +27,11 @@
 # Architecture:
 | **Feature** | **Component** | **Notes** |
 |---|---|---|
-| Family: | Unix-like, Linux | We wish to get UNIX certified, _zsh_ configured to be fully POSIX |
-| Kernel: | Linux | Modified to imitate microkernel in Redox style with OpenBSD security features |
+| Family: | Unix-like | We wish to get UNIX certified |
+| Kernel: | Linux | Modified to be XNU-style hybrid, microkernel part is in Mach and Redox style with OpenBSD security features |
 | Base: | Debian | Testing |
 | Interface: | COSMIC | Modified |
-| Shell: | _zsh_ | In POSIX mode, _bash_ as secondary shell |
+| Shell: | _xsh_ | _dash_ for _/bin/sh_ scripts, _zsh_ in POSIX _sh_ emulation mode as interactive, _bash_ as secondary shell for _/bin/bash_ shebang |
 | Userland: | GNU | with OpenBSD style configuration |
 | Packaging: | _superpkg_, _ultrapkg_, _flatpak_ | _superpkg_ is front-end for apt with _nix_ style, _ultrapkg_ is inpired BSD ports collections |
 | Keys: | **Super** | On our system **super** key is in place of **win** |
@@ -46,6 +46,7 @@ Shell on Flax keeps only 50 last commands of command-line history, that shows se
 ### Inspirations:
 | **Feature** | **Inspired by** | **Implementation** |
 |---|---|---|
+| Kernel | XNU, Redox, Mach, Minix, Linux | Hybrid microkernel with OpenBSD security features like kernel randomization, Mach IPC like in Redox, Linux modules with SELinux, FreeBSD jails, GNU Hurd system services, driver communication layer in kernelspace while drivers are in userspace mode, modules are the features to add to microkernel |
 | Registry | Windows, GNU Guix System | Plain text is sacred, _/etc_ is a unified single place for system wide configuration, symbolic links exist as _reg_ and _registry_ |
 | Access model | UNIX, and other Unix-like | Least privilege, mandatory access, users own files and directories |
 | FlaxBox | Knox from Samsung, Qubes OS, Whonix | Isolation with password required; containers and virtual machines |
@@ -60,8 +61,10 @@ Shell on Flax keeps only 50 last commands of command-line history, that shows se
 | System builder | Debian | _live-build_ is a tool used to package system into a single unified ISO file |
 | _superpkg_ | Windows, MacOS / OS X, Debian, GNU Guix System, NixOS | _.xpkg_ files as _.exe_ or _.pkg_, _.dmg_ from MacOS with GNU Guix / Nix style, _.ppkg_ are portable like _.appimage_ |
 | _ultrapkg_ | BSD, Void Linux | BSD ports collections style |
+| Everything is a file | UNIX, Plan 9 |  |
+| Ideals | C++, UNIX |  |
 
-
+[text](url)
 # Ideals:
 Our ideals are being:
 | **Ideal** | **Description** |
