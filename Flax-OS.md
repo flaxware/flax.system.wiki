@@ -29,11 +29,10 @@
 |---|---|---|
 | Family: | Unix-like | We wish to get UNIX certified |
 | Kernel: | KFlaX | Linux in userspace mode, _vkernel_, OpenBSD security features, SELinux, Mach IPC, API personalities, XNU-style |
-| Kernel type: | Hybrid |  |
-| Base: | Debian | Testing |
-| Interface: | COSMIC | Modified |
+| Kernel type: | Hybrid | XNU-style |
+| Interface: | COSMIC | Stacking and tilling, with glass and neon. |
 | Shell: | _xsh_ | _dash_ for _/bin/sh_ scripts, _zsh_ in _emulate sh_ as interactive, _bash_ as secondary shell for _/bin/bash_ shebang |
-| Userland: | GNU | with OpenBSD style configuration |
+| Userland: | GNU | with OpenBSD, NetBSD, FreeBSD tools. |
 | Packaging: | _superpkg_, _ultrapkg_, _flatpak_ | _superpkg_ is front-end for apt with _nix_ style, _ultrapkg_ is inpired BSD ports collections |
 | Keys: | **Super** | On our system **super** key is in place of **win** |
 
@@ -47,7 +46,7 @@ Shell on Flax keeps only 50 last commands of command-line history, that shows se
 ### Inspirations
 | **Feature** | **Inspired by** | **Implementation** |
 |---|---|---|
-| Kernel | XNU, Redox, Mach, Minix, Linux | Hybrid microkernel with OpenBSD security features like kernel randomization, Mach IPC like in Redox, Linux modules with SELinux, FreeBSD jails, GNU Hurd system services, driver communication layer in kernelspace while drivers are in userspace mode, modules are the features to add to microkernel |
+| Kernel | XNU, Redox, OpenBSD, Minix, Linux | XNU-style hybrid with OpenBSD security features, Mach IPC, _vkernel_ from DragonFly BSD, userspace mode Linux with modules like SELinux |
 | Registry | Windows, GNU Guix System | Plain text is sacred, _/etc_ is a unified single place for system wide configuration, symbolic links exist as _reg_ and _registry_ |
 | Access model | UNIX, and other Unix-like | Least privilege, mandatory access, users own files and directories |
 | FlaxBox | Knox from Samsung, Qubes OS, Whonix | Isolation with password required; containers and virtual machines |
