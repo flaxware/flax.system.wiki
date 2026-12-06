@@ -1,5 +1,3 @@
-![alt](url)
-
 <br />
 <div align="center">
   <a href="https://github.com/flaxware/flax.system/blob/main/images/logo.png">
@@ -28,7 +26,7 @@
 | **Feature** | **Component** | **Notes** |
 |---|---|---|
 | Family: | Unix-like | We wish to get UNIX certified |
-| Kernel: | KFlaX | Linux in userspace mode, _vkernel_, OpenBSD security features, SELinux, Mach IPC, API personalities, XNU-style |
+| Kernel: | _fkernel_ | Linux in userspace mode, _vkernel_, OpenBSD security features, SELinux, Mach IPC, API personalities, XNU-style |
 | Kernel type: | Hybrid | XNU-style |
 | Interface: | COSMIC | Stacking and tilling, with glass and neon. |
 | Shell: | _xsh_ | _dash_ for _/bin/sh_ scripts, _zsh_ in _emulate sh_ as interactive, _bash_ as secondary shell for _/bin/bash_ shebang |
