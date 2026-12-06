@@ -71,9 +71,78 @@ Our ideals are being:
 
 # History
 ## 1960s: Multics
+### Multix
+Father of Unix.
 
-## 2000s: Darwin (**XNU**)
+## 1970s: Unix time
+Unix time begins at 00:00:00 UTC on 1 January 1970.
+### C rewrite
+Moving an operating system to a high-level language was a major break from the norm. Most systems at the time were written in assembly.
+### Pipes
+McIlroy had proposed the idea years earlier, and the feature became a core part of the "do one thing well" philosophy.
+### BSD sparks
+Unix moved into universities because AT&T was restricted by a consent decree and licensed it for a small fee.
+### BSD light
+BSD began as add-ons to AT&T's Unix and became a separate lineage that is still alive in FreeBSD, DragonFly BSD, NetBSD, OpenBSD, and XNU partially.
+### Bourne bounce
+Seventh Edition introduces the Bourne shell, and it becomes the ancestor of the modern POSIX shell; The Seventh Edition is often treated as the common ancestor of most later Unix systems.
+
+## 1980s: Unix wars
+### Fragmentation
+Microsoft ships Xenix, its licensed Unix for microcomputers; Xenix was one of the most widely deployed Unix variants on early Intel PCs, and it was later sold to SCO.
+### GNU and System V spark
+Richard Stallman announces the GNU project, and AT&T releases System V at the same time. GNU deliberately spelled out "GNU's Not Unix" as a recursive acronym, and its tools later powered Linux.
+### System V fire
+The AT&T breakup lets the company sell Unix commercially. Before this, AT&T was barred from competing in computing, which is why Unix stayed largely academic.
+### Mach sparks
+Mach, a microkernel, is developed at Carnegie Mellon; Mach later became part of the GNU Hurd and XNU kernel used in macOS and iOS.
+### Minix, the important inspiration
+Andrew Tanenbaum releases MINIX, a Unix-like system built for teaching. MINIX inspired Linux and was the reason many students learned operating system design from a working kernel.
+### POSIX, solution to wars
+IEEE publishes POSIX 1003.1, and Richard Stallman suggested the name. POSIX is still the standard that Linux and BSD systems aim to follow.
+### Fruity Unix
+Apple releases A/UX, a Unix for the Macintosh. It was the first time Apple shipped a full Unix, and it was a precursor to later Mac Unix work.
+### NeXTStep, literally next step
+NeXTSTEP is real hybrid built on Mach and BSD, is released. Steve Jobs's NeXT company later became the basis for macOS when Apple acquired it in 1997.
+
+## 1990s: Unix-like, everyone did like
+### Linux
+Linus Torvalds announces Linux 0.01 on comp.os.minix on 25 August. His post said it was "just a hobby, won't be big and professional."
+### Not Unix
+Plan 9 from Bell Labs is released, and Linux moves to the GPL. Plan 9 treated almost everything as a file in a unified namespace, and it is seen as a research successor to Unix.
+### Less is more
+USL vs BSDi lawsuit over BSD code is settled. The settlement removed a small number of files, and that ruling helped BSD development continue.
+### BSD reloaded
+386BSD splits into FreeBSD and NetBSD.
+### Penguin unifies
+Slackware and Debian's first releases appear. Slackware is one of the oldest surviving Linux distributions.
+### Unix wars are done
+The UNIX 95 certification program is introduced by X/Open, and the trademark is now managed by The Open Group. Certification requires passing a costly test suite, which is why very few Linux-based systems have ever been certified.
+### BSD king
+OpenBSD forks from NetBSD, with a strong focus on security. OpenBSD is known for its audit culture, and it introduced features such as OpenSSH.
+
+## 2000s.1: Darwin (XNU)
+### Forbidden fruit
+Apple open-sources Darwin, which includes the hybrid XNU kernel. XNU combines Mach and BSD parts, and it is the reason macOS is UNIX-certified.
+### X
+Mac OS X is released. Mac OS X 10.5 Leopard was the first Apple release certified as UNIX 03 in 2007.
 > _Because it's about evolution_
+
+## 2000s.2: Dragons
+### DragonFly
+DragonFly BSD forks from FreeBSD 4.8, and it later adds the vkernel. Its founder, Matthew Dillon, built a virtual kernel for running kernels inside user space.
+### Sunrise
+Sun open-sources Solaris as OpenSolaris. After Oracle bought Sun in 2010, the community forked it into illumos.
+### DroidWare
+Android ships on a Linux-based kernel. Android is the most widely deployed Unix-like system on Earth, although it is not certified as UNIX.
+
+## 2010s: Unix temple assembling
+### Qubes of metatrone
+The Qubes project is announced, built on the Xen hypervisor. The Xen hypervisor is what makes the isolation possible, and each app runs in its own domain.
+### Metal rust
+Redox OS, a Unix-like microkernel written in Rust, begins. It is a modern attempt to reimagine the Unix model with memory safety.
+### Third temple of god
+Davis began the project in the 1990s under the name LoseThos and renamed it TempleOS in 2005. The last release, version 5.03, came out in 2017, and Davis died in August 2018. Its graphics are limited to a 640×480, 16-color display, and it uses its own compiled language, HolyC, holy sea, which is a variant of C, it's also used as a system shell. The whole system is roughly 100,000 lines of code, and Davis released it into the public domain. Its design is an extreme version of Unix's "small and understandable" philosophy, but it rejects nearly everything else about Unix, including security boundaries and the network. It is still widely studied as a single-author, end-to-end system. Davis saw the system as a "Third Temple," a place of worship dedicated to God, and he described it as a divine revelation rather than just software. He said he received guidance for its design through visions and dreams, and he described its purpose as spiritual. They shaped nearly every design decision.
 
 ## 2020: Pre-Flax
 ### Studies
@@ -86,7 +155,7 @@ Taken from BSD, using *ps* options without the leading dash invokes the command 
 
 ## 2021: Flax
 Work on **Flax** started in December 2021, with desktop users being the target while being security-first, there was a big research done to build a system, many desktop environments were on our eye, the interface before _COSMIC_ was _xfce_ themed and called _xfce-trinity_ then _nitro-trinity_. At first the idea was to use OpenBSD as a base, then Redox, then XNU, but we decided to keep Linux kernel, in future we are planning to adapt it to our architecture plans. Diamond shaped logo came from **super** key on our system, purple color comes as a metaphor to two pills from Matrix movie being mixed, red is offense, blue is defense. The idea for ideals comes from "The C++ Programming Language" book.
-> We try to keep **Flax** as "Unixy" as possible while allowing it to mutate like BSD is genetically UNIX.
+> _We try to keep **Flax** as "Unixy" as possible while allowing it to mutate like BSD is genetically UNIX._
 
 ## 2026: Flaxware
 The name **Neo** for first **Flax OS** was inspired by Matrix movie, the main meaning of **Neo** is new, it's evolution as Steve Jobs said about Darwin.
