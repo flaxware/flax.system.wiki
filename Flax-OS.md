@@ -23,6 +23,7 @@
 > _Turn your computer into a **supercomputer**._
 
 # Architecture
+For now that architecture are plans.
 | **Feature** | **Component** | **Notes** |
 |---|---|---|
 | Family: | Unix-like | We wish to get UNIX certified |
@@ -186,4 +187,5 @@ The name **Neo** for first **Flax OS** was inspired by Matrix movie, the main me
 | **Version** | **Codename** | **Build** | **Date** |
 |---|---|---|---|
 | FLAX SYSTEM I | Neo | 80 | 2027 |
+### 1.0 Neo
 
