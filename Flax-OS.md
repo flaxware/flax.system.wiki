@@ -27,12 +27,12 @@ For now that architecture are plans.
 | **Feature** | **Component** | **Notes** |
 |---|---|---|
 | Family: | Unix-like | We wish to get UNIX certified |
-| Kernel: | _xkernel_ | XNU-style with vkernel |
-| Kernel type: | Hybrid | Monolithic performance with microkernel flexibility |
+| Kernel: | Redox | Rust based |
+| Kernel type: | Microkernel | Monolithic performance with microkernel flexibility |
 | Interface: | COSMIC | Stacking and tilling, with glass and neon. |
 | Shell: | _xsh_ | Aims to be POSIX-first |
-| Userland: | GNU | Classic ecosystem |
-| Packaging: | _superpkg_, _ultrapkg_, _flatpak_ | _xpkg_, _ppkg_, _ultrapkg_ is inpired BSD ports collections |
+| Userland: | Custom | Classic Redox Rust based ecosystem |
+| Packaging: | _superpkg_, _ultrapkg_ | _xpkg_ click and install, _ppkg_ for _ultrapkg_ is inpired BSD ports collections and includes only source and compiles into _xpkg_ |
 | Keys: | **Super** | On our system **super** key is in place of **win** |
 
 ## Philosophy
@@ -58,7 +58,7 @@ Our ideals are being:
 ### Project goals
 - Be fully POSIX compliant.
 - Become UNIX certified.
-- Become mainstream Linux distro.
+- Become mainstream Unix distro.
 - Deliver a secure-by-default system.
 - Make advanced cybersecurity concepts accessible to anyone.
 - Provide a reliable platform for secure computing and everyday use.
