@@ -64,12 +64,6 @@ Our ideals are being:
 - Provide a reliable platform for secure computing and everyday use.
 > _The best way to learn our system is by tweaking and overstanding its security._
 
-## Kernel
-| **Space** | **Component** | **Baseline** | **Layered** |
-|---|---|---|---|
-| Userspace | _vkernel_ | **Service subsystem:** file-like services | **Environment subsystems:** POSIX, Linux with security APIs of OpenBSD |
-| Kernelspace | _Redox_ | **Kernel subsystems:** Mach-style IPC, kernel services, memory management, file systems, I/O | **Modular subsystems:** security, drivers |
-
 # History
 ## 1960s: Multics
 ### Multix
@@ -189,4 +183,3 @@ The name **Neo** for first **Flax OS** was inspired by Matrix movie, the main me
 |---|---|---|---|
 | FLAX SYSTEM I | Neo | 80 | 2027 |
 ### 1.0 Neo
-
